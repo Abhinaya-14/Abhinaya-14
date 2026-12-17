@@ -1,7 +1,6 @@
-```markdown
-<div align="center">
+ <div align="center">
 
-# 👋 Hi, I'm Abhinaya
+# 👋 Hi, I'm Abhinaya Kaki
 
 ### *Discipline × Consistency × Growth*
 
@@ -25,33 +24,29 @@ I'm a **B.Tech Computer Science Engineering student** passionate about building 
 
 ## 🚀 Featured Projects
 
-### Arogya Mitra – Telemedicine Platform 🏥
+### 🏥 Arogya Mitra – Telemedicine Platform
 
 **A multilingual healthcare platform designed to improve access to medical services**, especially in rural areas.
 
-Connects patients with healthcare services through a simple and accessible digital platform.
-
 **Key Features:**
-- 🩺 **Online Consultations** - Enables patients to connect with healthcare professionals.
-- 📅 **Appointment Booking** - Simplifies scheduling medical consultations.
-- 💊 **Digital Prescriptions** - Provides digital access to prescriptions.
-- 🌐 **Multilingual Support** - Makes healthcare services accessible to different language users.
-- 🚑 **Emergency Services** - Includes medicine delivery and ambulance booking.
+- 🩺 **Online Consultations** – Connects patients with healthcare professionals.
+- 📅 **Appointment Booking** – Simplifies scheduling medical consultations.
+- 💊 **Digital Prescriptions** – Provides digital access to prescriptions.
+- 🌐 **Multilingual Support** – Makes healthcare services accessible to different language users.
+- 🚑 **Emergency Services** – Includes medicine delivery and ambulance booking.
 
 **Tech Stack:** React, Node.js, Express.js, MongoDB
 
-### WebScanPro – Web Application Security Testing Tool 🔐
+### 🔐 WebScanPro – Web Application Security Testing Tool
 
 **A Python-based web application security testing tool** developed during the Infosys Springboard virtual internship.
 
-Identifies common web vulnerabilities through automated scanning and security analysis.
-
 **Key Features:**
-- 🔍 **SQL Injection Detection** - Identifies potential SQL injection vulnerabilities.
-- 🛡️ **XSS Detection** - Detects Cross-Site Scripting vulnerabilities.
-- 🔐 **Broken Authentication** - Identifies authentication-related security weaknesses.
-- 🔎 **IDOR Detection** - Checks for insecure direct object reference vulnerabilities.
-- 📊 **Security Reports** - Generates reports containing vulnerability details and severity.
+- 🔍 **SQL Injection Detection** – Identifies potential SQL injection vulnerabilities.
+- 🛡️ **XSS Detection** – Detects Cross-Site Scripting vulnerabilities.
+- 🔐 **Broken Authentication** – Identifies authentication-related security weaknesses.
+- 🔎 **IDOR Detection** – Checks for insecure direct object reference vulnerabilities.
+- 📊 **Security Reports** – Generates reports containing vulnerability details and severity.
 
 **Tech Stack:** Python, Requests, BeautifulSoup, JSON
 
@@ -60,9 +55,9 @@ Identifies common web vulnerabilities through automated scanning and security an
 ## 🎯 Current Focus (2026–2027)
 
 ```java
-focus_areas = {
+focusAreas = {
     "Programming": ["Java", "DSA", "OOP"],
-    "Full_Stack": ["React", "JavaScript", "REST APIs"],
+    "FullStack": ["React", "JavaScript", "REST APIs"],
     "Database": ["SQL", "MySQL", "DBMS"],
     "Goal": "Strong Software Engineer"
 };
@@ -73,7 +68,7 @@ focus_areas = {
 - ⚛️ Building expertise in **React and Full Stack Development**.
 - 🗄️ Improving knowledge of **SQL and Database Management**.
 - 🔧 Exploring **Backend Development and REST APIs**.
-- 🚀 Working towards becoming a **strong and industry-ready software engineer**.
+- 🚀 Working towards becoming a **strong, industry-ready software engineer**.
 
 ---
 
@@ -126,4 +121,14 @@ I'm always open to discussing technology, collaborating on projects, or sharing 
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Abhinaya-14/)
 
-[![Email](https://img.shields.io/badge/Email-Contact-D148
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:abhinayakaki@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💭 *"The expert in anything was once a beginner."*
+
+</div>
