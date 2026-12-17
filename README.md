@@ -14,7 +14,6 @@
 
 I'm a **B.Tech Computer Science Engineering student** passionate about building strong computer science foundations and solving real-world problems through technology. I believe in learning by building and maintaining consistent practice to achieve mastery.
 
-- 💼 **Selected for Infosys – Systems Engineer**
 - 🎓 **B.Tech CSE** – Mohan Babu University
 - 🔹 **Core Skills:** Java, DSA, OOP, SQL, DBMS, JavaScript, React
 - 🔹 **Approach:** Learning by building & consistent practice
