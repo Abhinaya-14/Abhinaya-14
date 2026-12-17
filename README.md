@@ -1,153 +1,129 @@
-# ✨ ABHINAYA KAKI
+```markdown
+<div align="center">
 
-### `Building ideas into applications, one line of code at a time.`
+# 👋 Hi, I'm Abhinaya
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Developer+%7C+Problem+Solver;Full+Stack+Development+Enthusiast;Turning+Curiosity+Into+Code;Learning.+Building.+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Java+Developer+%7C+Problem+Solver;Full+Stack+Development+Enthusiast;Turning+Curiosity+Into+Code;Learning.+Building.+Improving)." alt="Typing SVG" />
-\</p>
+### *Discipline × Consistency × Growth*
 
----
+> *"Learning to build, one step at a time."* ✈️
 
-### 🧑‍💻 `whoami`
-
-I'm a Computer Science Engineering student who enjoys turning complex problems into practical solutions.
-
-- 🎓 B.Tech CSE | Mohan Babu University
-- 💼 Selected for the **Infosys Systems Engineer** role
-- ☕ Java is my primary programming language
-- 🧩 Interested in Data Structures, Algorithms, and Full Stack Development
-- 🌱 Exploring the MERN stack and ServiceNow
-- 🎯 Goal: Grow into a strong software engineer by continuously learning and building.
+</div>
 
 ---
 
-### 🚀 Things I've Built
+## 👩‍💻 About Me
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+I'm a **B.Tech Computer Science Engineering student** passionate about building strong computer science foundations and solving real-world problems through technology. I believe in learning by building and maintaining consistent practice to achieve mastery.
 
-#### 🏥 Arogya Mitra
-
-**A Telemedicine Platform**
-
-A healthcare solution designed to make essential medical services more accessible, especially for rural communities.
-
-- React-based user interface
-- Appointment booking
-- Online consultations
-- Digital prescriptions
-- Medicine delivery and ambulance booking
-
-`React` `Node.js` `Express.js` `MongoDB`
-
-\</td>
-\<td width="50%" valign="top">
-
-#### 🛡️ WebScanPro
-
-**Web Application Security Testing Tool**
-
-A security testing project that identifies common web application vulnerabilities and generates reports.
-
-- SQL Injection detection
-- Cross-Site Scripting (XSS)
-- Broken Authentication
-- IDOR vulnerability checks
-- Security report generation
-
-`Python` `BeautifulSoup` `Requests` `JSON`
-
-\</td>
-\</tr>
-\</table>
+- 💼 **Selected for Infosys – Systems Engineer**
+- 🎓 **B.Tech CSE** – Mohan Babu University
+- 🔹 **Core Skills:** Java, DSA, OOP, SQL, DBMS, JavaScript, React
+- 🔹 **Approach:** Learning by building & consistent practice
+- 🔹 **Interests:** Problem Solving, Full Stack Development, Backend Development & Software Engineering
 
 ---
 
-### ⚙️ My Developer Toolkit
+## 🚀 Featured Projects
 
-**Languages**
+### Arogya Mitra – Telemedicine Platform 🏥
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-\</p>
+**A multilingual healthcare platform designed to improve access to medical services**, especially in rural areas.
 
-**Frontend & Backend**
+Connects patients with healthcare services through a simple and accessible digital platform.
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" />
-\</p>
+**Key Features:**
+- 🩺 **Online Consultations** - Enables patients to connect with healthcare professionals.
+- 📅 **Appointment Booking** - Simplifies scheduling medical consultations.
+- 💊 **Digital Prescriptions** - Provides digital access to prescriptions.
+- 🌐 **Multilingual Support** - Makes healthcare services accessible to different language users.
+- 🚑 **Emergency Services** - Includes medicine delivery and ambulance booking.
 
-**Database & Tools**
+**Tech Stack:** React, Node.js, Express.js, MongoDB
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
-\</p>
+### WebScanPro – Web Application Security Testing Tool 🔐
+
+**A Python-based web application security testing tool** developed during the Infosys Springboard virtual internship.
+
+Identifies common web vulnerabilities through automated scanning and security analysis.
+
+**Key Features:**
+- 🔍 **SQL Injection Detection** - Identifies potential SQL injection vulnerabilities.
+- 🛡️ **XSS Detection** - Detects Cross-Site Scripting vulnerabilities.
+- 🔐 **Broken Authentication** - Identifies authentication-related security weaknesses.
+- 🔎 **IDOR Detection** - Checks for insecure direct object reference vulnerabilities.
+- 📊 **Security Reports** - Generates reports containing vulnerability details and severity.
+
+**Tech Stack:** Python, Requests, BeautifulSoup, JSON
 
 ---
 
-### 🧠 Currently In My Learning Lab
+## 🎯 Current Focus (2026–2027)
 
 ```java
-class MyGrowth {
-
-    String primaryLanguage = "Java";
-    String[] focusingOn = {
-        "Data Structures & Algorithms",
-        "React.js",
-        "Full Stack Development",
-        "SQL & Database Management",
-        "ServiceNow"
-    };
-
-    String mindset = "Learn → Build → Debug → Repeat";
-}
+focus_areas = {
+    "Programming": ["Java", "DSA", "OOP"],
+    "Full_Stack": ["React", "JavaScript", "REST APIs"],
+    "Database": ["SQL", "MySQL", "DBMS"],
+    "Goal": "Strong Software Engineer"
+};
 ```
 
-- Strengthening problem-solving skills through coding practice.
-- Building practical applications with React and backend technologies.
-- Exploring ServiceNow concepts, including CSA and CAD learning paths.
+- 📚 Mastering **Data Structures & Algorithms** for interview readiness.
+- ☕ Strengthening **Java and Object-Oriented Programming**.
+- ⚛️ Building expertise in **React and Full Stack Development**.
+- 🗄️ Improving knowledge of **SQL and Database Management**.
+- 🔧 Exploring **Backend Development and REST APIs**.
+- 🚀 Working towards becoming a **strong and industry-ready software engineer**.
 
 ---
 
-### 📊 My GitHub Journey
+## 🛠️ Tech Stack
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Abhinaya-14&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Abhinaya-14\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Abhinaya-14&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Abhinaya-14\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+**Languages**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Abhinaya-14&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Abhinaya-14\&layout=compact\&theme=tokyonight\&hide_border=true)" height="150" /> \</p>
+**Frontend Development**  
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+
+**Backend & Databases**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+
+**Tools & Platforms**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellij-idea&logoColor=white)
+
+**Core CS**  
+`Data Structures` • `Algorithms` • `OOP` • `DBMS` • `Problem Solving`
 
 ---
 
-### 🌻 Beyond The Code
+## ✈️ Philosophy
 
-When I'm not debugging or solving problems, you'll probably find me:
+> *"Learning to build, one step at a time."*  
+> *Strong fundamentals build lasting growth.*
 
-- 🎵 Listening to music
-- 🧩 Challenging myself with problem-solving
-- 🌱 Exploring something new in technology
+I believe in the power of **discipline**, **consistency**, and **continuous growth**. Every problem solved, every concept learned, and every project built is another step toward becoming a better engineer.
 
 ---
 
-### 🤝 Let's Connect & Collaborate
+## 🤝 Let's Connect!
 
-I'm always open to learning, sharing ideas, and connecting with fellow developers.
+I'm always open to discussing technology, collaborating on projects, or sharing knowledge. Feel free to reach out!
 
-\<p align="center">   \<a href="[https://github.com/Abhinaya-14](https://github.com/Abhinaya-14)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<i>"Great software isn't built in a day. It's built one thoughtful improvement at a time."\</i>
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kaki-abhinaya-15505a302)
 
-\<p align="center">
-&#x20; ⭐ Thanks for stopping by! Keep exploring, keep building.
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Abhinaya-14/)
+
+[![Email](https://img.shields.io/badge/Email-Contact-D148
